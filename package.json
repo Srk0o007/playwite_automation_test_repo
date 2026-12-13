@@ -1,0 +1,23 @@
+{
+  "name": "playwite_automation_test_repo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Srk0o007/playwite_automation_test_repo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Srk0o007/playwite_automation_test_repo/issues"
+  },
+  "homepage": "https://github.com/Srk0o007/playwite_automation_test_repo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
