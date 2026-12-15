@@ -21,9 +21,3 @@ test("My First Test", async ({page}) => {
         await expect(page.getByRole('heading', { name: 'Frontend Engineering', exact: true })).toBeVisible();
     });
 });
-
-
-//go to the portfolio https://mohdshahrukh.in/
-//verify the page is loaded and the title is "Mohd Shahrukh | Software Development Engineer – Frontend"
-//verify the main heading "Mohd Shahrukh" is visible
-//verify the portfolio contains the heading "Frontend Engineering"
