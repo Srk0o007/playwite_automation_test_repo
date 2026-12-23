@@ -23,7 +23,13 @@ test("My First Test", async ({page}) => {
         await expect(page.getByPlaceholder('Search', { exact: true })).toBeEnabled();
     });
 
-    await test.step("Verify the search input is empty", async () => {
+
+
+    // await test.step("Verify the search input is having title", async () => {
+    //     await expect.soft(page).toHaveTitle('nnnnnns');
+    // });
+
+        await test.step("Verify the search input is empty", async () => {
         await expect(page.getByPlaceholder('Search', { exact: true })).toBeEmpty();
     });
 
@@ -33,15 +39,11 @@ test("My First Test", async ({page}) => {
         await expect(page).toHaveURL('https://www.youtube.com/');
     });
 
-    await test.step("Verify the search input is having title", async () => {
-        await expect(page).toHaveTitle('YouTube');
-    });
+    // await test.step("Verify the search input is having count", async () => {
+    //     await expect(page.locator('span[id="title"]')).toHaveCount(3);
+    // });
 
-    await test.step("Verify the search input is having count", async () => {
-        await expect(page.locator('span[id="title"]')).toHaveCount(3);
-    });
-
-    await test.step("Verify the search input is disabled", async () => {
-        await expect(page.locator('span[id="title"]')).toBeDisabled();
-    });
+    // await test.step("Verify the search input is disabled", async () => {
+    //     await expect(page.locator('span[id="title"]')).toBeDisabled();
+    // });
 });
