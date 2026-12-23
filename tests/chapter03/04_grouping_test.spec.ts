@@ -11,7 +11,7 @@ test.describe('SmokeTesting',() =>{
         });
 
         await test.step("Verify the page is loaded and the title is correct", async () => {
-            await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+            await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
         });
 
         await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
@@ -32,7 +32,7 @@ test.describe('regression Testing',() =>{
         });
 
         await test.step("Verify the page is loaded and the title is correct", async () => {
-            await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+            await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
         });
 
         await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
@@ -51,7 +51,7 @@ test.describe('regression Testing',() =>{
         });
 
         await test.step("Verify the page is loaded and the title is correct", async () => {
-            await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+            await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
         });
 
         await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
@@ -62,4 +62,23 @@ test.describe('regression Testing',() =>{
             await expect(page.getByRole('heading', { name: 'Frontend Engineering', exact: true })).toBeVisible();
         });
     });
+
+        test("My First Test4", async ({page}) => {
+        await test.step("Go to the portfolio mohdshahrukh.in", async () => {
+            await page.goto("https://mohdshahrukh.in/");
+        });
+
+        await test.step("Verify the page is loaded and the title is correct", async () => {
+            await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
+        });
+
+        await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
+            await expect(page.getByRole('heading', { level: 1, name: 'Mohd Shahrukh' })).toBeVisible();
+        });
+
+        await test.step("Verify the portfolio contains the heading 'Frontend Engineering'", async () => {
+            await expect(page.getByRole('heading', { name: 'Frontendddd Engineering', exact: true })).toBeVisible();
+        });
+    });
 })
+

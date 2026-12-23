@@ -11,7 +11,7 @@ test("My First Test1", {tag: ['@SmokeTesting']}, async ({page}) => {
     });
 
     await test.step("Verify the page is loaded and the title is correct", async () => {
-        await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+        await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
     });
 
     await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
@@ -31,7 +31,7 @@ test("My First Test2", {tag: ['@SmokeTesting', '@RegressionTesting']}, async ({p
     });
 
     await test.step("Verify the page is loaded and the title is correct", async () => {
-        await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+        await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
     });
 
     await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
@@ -50,7 +50,7 @@ test("My First Test3", {tag: ['@RegressionTesting']}, async ({page}) => {
     });
 
     await test.step("Verify the page is loaded and the title is correct", async () => {
-        await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+        await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
     });
 
     await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {

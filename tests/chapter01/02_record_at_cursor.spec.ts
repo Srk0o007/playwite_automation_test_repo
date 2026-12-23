@@ -10,7 +10,7 @@ test("Record at Cursor", async ({page}) => {
     });
 
     await test.step("Verify the page is loaded and the title is correct", async () => {
-        await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+        await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
     });
 
     await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {

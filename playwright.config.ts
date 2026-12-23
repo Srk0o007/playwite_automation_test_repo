@@ -4,21 +4,24 @@ import { defineConfig, devices } from '@playwright/test';
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
  */
-// import dotenv from 'dotenv';
-// import path from 'path';
-// dotenv.config({ path: path.resolve(__dirname, '.env') });
+import dotenv from 'dotenv';
+import path from 'path';
+dotenv.config({ path: path.resolve(__dirname, '.env') });
+
+// `--list` only shows the tests, so do not write "skipped" Allure results for it.
+const isListOnly = process.argv.includes('--list');
 
 /**
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
   testDir: './tests',
-  globalTimeout: 60 * 60 * 1000,
-  timeout: 2 * 60 * 1000,
+  // globalTimeout: 60 * 60 * 1000,
+  // timeout: 2 * 60 * 1000,
 
-  expect: {
-    timeout: 10000,
-  },
+  // expect: {
+  //   timeout: 10000,
+  // },
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -28,12 +31,12 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: 'html',
+  reporter: [['html'], ['list'], ['json', {outputFile: 'json-test-report.json'}], ['junit',  {outputFile: 'junit-test-report.xml'}], ...(isListOnly ? [] : [['allure-playwright'] as ['allure-playwright']])],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
-
+    video: 'on',
     screenshot: 'only-on-failure',
 
     headless: false,

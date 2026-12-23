@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="3.988974000000002">
+<testsuite name="chapter05\01_env_file_test.spec.ts" timestamp="2026-12-23T12:02:13.507Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="2.257" errors="0">
+<testcase name="My First Test" classname="chapter05\01_env_file_test.spec.ts" time="2.257">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\chapter05-01_env_file_test-My-First-Test-Google-Chrome\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,16 +1,16 @@
 
 
-//import the playwright
+//import the playwright //add skip on test.skip like
 
 import {test, expect} from "@playwright/test";
 
-test.only("My First Test1", async ({page}) => {
+test("My First Test1", async ({page}) => {
     await test.step("Go to the portfolio mohdshahrukh.in", async () => {
         await page.goto("https://mohdshahrukh.in/");
     });
 
     await test.step("Verify the page is loaded and the title is correct", async () => {
-        await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+        await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
     });
 
     await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
@@ -28,7 +28,7 @@ test("My First Test2", async ({page}) => {
     });
 
     await test.step("Verify the page is loaded and the title is correct", async () => {
-        await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+        await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
     });
 
     await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
@@ -47,7 +47,7 @@ test("My First Test3", async ({page}) => {
     });
 
     await test.step("Verify the page is loaded and the title is correct", async () => {
-        await expect(page).toHaveTitle('Mohd Shahrukh | Software Development Engineer – Frontend');
+        await expect(page).toHaveTitle('Mohd Shahrukh | Frontend Engineer – React.js, Next.js, TypeScript');
     });
 
     await test.step("Verify the main heading 'Mohd Shahrukh' is visible", async () => {
